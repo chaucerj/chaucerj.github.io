@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Chaucer Jiang — Software Developer</title>
+<meta name="description" content="Personal portfolio of Chaucer Jiang (chaucerj): open-source software projects in TypeScript, JavaScript and Python.">
+<style>
+  :root{
+    --bg:#0d1117; --surface:#161b22; --border:#30363d;
+    --text:#e6edf3; --muted:#9da7b3; --accent:#58a6ff; --accent2:#3fb950;
+  }
+  *{box-sizing:border-box}
+  body{margin:0;background:var(--bg);color:var(--text);
+    font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Helvetica,Arial,sans-serif;
+    line-height:1.6}
+  .wrap{max-width:880px;margin:0 auto;padding:48px 24px 64px}
+  header{border-bottom:1px solid var(--border);padding-bottom:28px;margin-bottom:36px}
+  h1{font-size:2.2rem;margin:0 0 6px}
+  .role{color:var(--accent);font-size:1.1rem;margin:0 0 14px}
+  .intro{color:var(--muted);max-width:680px;margin:0 0 18px}
+  .links a{color:var(--accent);text-decoration:none;margin-right:18px}
+  .links a:hover{text-decoration:underline}
+  h2{font-size:1.35rem;margin:0 0 18px}
+  .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:16px}
+  .card{background:var(--surface);border:1px solid var(--border);border-radius:10px;padding:18px}
+  .card h3{margin:0 0 8px;font-size:1.05rem}
+  .card h3 a{color:var(--text);text-decoration:none}
+  .card h3 a:hover{color:var(--accent)}
+  .card p{color:var(--muted);font-size:.92rem;margin:0 0 12px}
+  .tag{display:inline-block;font-size:.75rem;color:var(--accent2);
+    border:1px solid var(--border);border-radius:999px;padding:1px 9px;margin-right:6px}
+  section{margin-bottom:44px}
+  .skills{color:var(--muted)}
+  .skills strong{color:var(--text)}
+  footer{border-top:1px solid var(--border);padding-top:20px;color:var(--muted);font-size:.9rem}
+  footer a{color:var(--accent);text-decoration:none}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <h1>Chaucer Jiang</h1>
+    <p class="role">Software Developer · Open Source Builder</p>
+    <p class="intro">
+      I build small, focused software tools and interactive web applications,
+      mostly in TypeScript, JavaScript and Python. My recent work spans
+      developer tooling, data-visualisation dashboards, interpreters and
+      canvas-rendered browser applications — each shipped as a public,
+      self-contained repository.
+    </p>
+    <p class="links">
+      <a href="https://github.com/chaucerj">GitHub — @chaucerj</a>
+      <a href="mailto:chaucer.jiang@gmail.com">chaucer.jiang@gmail.com</a>
+    </p>
+  </header>
+
+  <section>
+    <h2>Selected Projects</h2>
+    <div class="grid">
+
+      <article class="card">
+        <h3><a href="https://github.com/chaucerj/pawrecall">pawrecall</a></h3>
+        <p>Full-text search over local conversation-history archives.
+           A single dependency-free Python file exposing both a CLI and an
+           MCP server interface, with careful handling of CJK text
+           tokenisation and ranking.</p>
+        <span class="tag">Python</span><span class="tag">CLI</span><span class="tag">Search</span>
+      </article>
+
+      <article class="card">
+        <h3><a href="https://github.com/chaucerj/tiny-stack-vm">tiny-stack-vm</a></h3>
+        <p>A bit-exact interpreter for a small stack-based virtual machine
+           instruction set, written in TypeScript. Passes the full practice
+           test suite with exact integer semantics and deterministic
+           execution.</p>
+        <span class="tag">TypeScript</span><span class="tag">Interpreter</span><span class="tag">VM</span>
+      </article>
+
+      <article class="card">
+        <h3><a href="https://github.com/chaucerj/token-radar">token-radar</a></h3>
+        <p>A data dashboard that screens newly launched tokens against a
+           DeFiLlama market snapshot: ingestion, scoring heuristics and a
+           ranked, filterable front-end view in TypeScript.</p>
+        <span class="tag">TypeScript</span><span class="tag">Data</span><span class="tag">Dashboard</span>
+      </article>
+
+      <article class="card">
+        <h3><a href="https://github.com/chaucerj/golden-desert-courier">golden-desert-courier</a></h3>
+        <p>An open-world browser application rendered on a single HTML
+           canvas: a 4800×3200 procedurally drawn map, nine landmarks,
+           a quest chain, minimap and full-screen map, with no build step
+           and no external assets.</p>
+        <span class="tag">JavaScript</span><span class="tag">Canvas</span><span class="tag">Procedural</span>
+      </article>
+
+      <article class="card">
+        <h3><a href="https://github.com/chaucerj/neon-night-market-kart">neon-night-market-kart</a></h3>
+        <p>A pseudo-3D road renderer in vanilla JavaScript: segment-based
+           perspective projection, sprite scaling, drift physics and a
+           lap-timing system, all in one static page.</p>
+        <span class="tag">JavaScript</span><span class="tag">Canvas</span><span class="tag">Rendering</span>
+      </article>
+
+      <article class="card">
+        <h3><a href="https://github.com/chaucerj/sky-post">sky-post</a></h3>
+        <p>A side-scrolling flight simulation in a single HTML file:
+           parallax island scenery, simple lift/drag flight model,
+           collectible routing and a day-dusk lighting gradient.</p>
+        <span class="tag">HTML</span><span class="tag">Canvas</span><span class="tag">Simulation</span>
+      </article>
+
+      <article class="card">
+        <h3><a href="https://github.com/chaucerj/spot-the-difference">spot-the-difference</a></h3>
+        <p>Three hand-drawn SVG scenes with a difference-detection engine:
+           coordinate hit-testing, hint system and progress tracking.
+           Fully offline, zero dependencies.</p>
+        <span class="tag">JavaScript</span><span class="tag">SVG</span><span class="tag">Offline</span>
+      </article>
+
+    </div>
+  </section>
+
+  <section>
+    <h2>What I Work With</h2>
+    <p class="skills">
+      <strong>Languages:</strong> TypeScript, JavaScript, Python<br>
+      <strong>Front-end:</strong> vanilla DOM/Canvas/SVG, static-site delivery, GitHub Pages<br>
+      <strong>Tooling:</strong> Node.js, Git, CLI design, MCP servers<br>
+      <strong>Interests:</strong> developer tools, interpreters, data visualisation, procedural rendering
+    </p>
+  </section>
+
+  <footer>
+    <p>© Chaucer Jiang ·
+       <a href="https://github.com/chaucerj">github.com/chaucerj</a> ·
+       <a href="mailto:chaucer.jiang@gmail.com">chaucer.jiang@gmail.com</a>
+    </p>
+  </footer>
+</div>
+</body>
+</html>
